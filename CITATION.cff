@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: >-
+  Replication package: When does selective stablecoin migration
+  erode monetary transmission faster than balances?
+message: If you use this software, please cite it as below.
+type: software
+authors:
+  - given-names: Sumedh
+    family-names: Seetharaman
+    orcid: "https://orcid.org/0009-0005-3512-6636"
+repository-code: "REPOSITORY"
+license: MIT
+version: 0.3.0
+date-released: "2026-07-24"
+keywords:
+  - digital dollarization
+  - stablecoins
+  - monetary policy transmission
+  - agent-based simulation

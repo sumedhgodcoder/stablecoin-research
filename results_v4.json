@@ -1,0 +1,89 @@
+{
+  "calibration_fit": {
+    "S0_target": 0.08,
+    "S0_fit": 0.08,
+    "conc_target": 0.6,
+    "conc_fit": 0.56888,
+    "cbar": 0.8452,
+    "dp": 4.9998,
+    "S0_abs_err": 0.0,
+    "conc_abs_err": 0.03112
+  },
+  "thr_baseline": 0.3422,
+  "identity_max_abs_error": 2.220446049250313e-16,
+  "beta_S30_Positive sorting": 0.17973,
+  "beta_S30_Zero sorting (permuted)": -0.00161,
+  "beta_S30_Zero loadings": 0.00223,
+  "beta_S30_Negative sorting": -0.22807,
+  "frac_grid_negative_beta": 0.1065,
+  "beta_map_min": -0.2859,
+  "beta_map_max": 0.289,
+  "spec_pa": {
+    "beta": 0.1797,
+    "rho": 0.4286,
+    "CV": 1.3677,
+    "sd_x": 0.3066,
+    "thr": 0.3422
+  },
+  "spec_disc": {
+    "beta": 0.2276,
+    "rho": 0.3974,
+    "CV": 1.3677,
+    "sd_x": 0.4187,
+    "thr": 0.3494
+  },
+  "spec_ps": {
+    "beta": 0.039,
+    "rho": 0.4548,
+    "CV": 1.3677,
+    "sd_x": 0.0628,
+    "thr": 0.4778
+  },
+  "beta_over_S0_range": [
+    0.1861,
+    0.2021,
+    0.2074,
+    0.2103,
+    0.2122,
+    0.2134,
+    0.2143,
+    0.2149,
+    0.2155
+  ],
+  "beta_over_firm_share": [
+    0.2109,
+    0.2057,
+    0.2013,
+    0.1872,
+    0.1765
+  ],
+  "variants": {
+    "Baseline": 0.2109,
+    "No network effect": 0.0709,
+    "No infra. feedback": 0.1906,
+    "Yield-bearing coin": 0.2135
+  },
+  "N_convergence": {
+    "5000": {
+      "mean": 0.3501,
+      "sd": 0.00632
+    },
+    "10000": {
+      "mean": 0.3442,
+      "sd": 0.00226
+    },
+    "20000": {
+      "mean": 0.3441,
+      "sd": 0.0035
+    },
+    "40000": {
+      "mean": 0.3443,
+      "sd": 0.00355
+    },
+    "80000": {
+      "mean": 0.3431,
+      "sd": 0.00157
+    }
+  },
+  "permutation_max_abs_beta": 0.00205
+}
